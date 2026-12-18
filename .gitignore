@@ -1,0 +1,70 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Tirion/Omega/local application state and private configuration
+.omega/
+configpip/
+*.local
+*.local.*
+
+# Local databases and database sidecars
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated outputs (retain reproducible input samples below)
+data/repaired_transactions.csv
+data/quarantined_transactions.csv
+reports/*.json
+!reports/.gitkeep
+
+# Logs, temporary files, and operating-system artifacts
+logs/*
+!logs/.gitkeep
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+
+# Packaged build artifacts
+build/
+dist/
+*.egg-info/
